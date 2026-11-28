@@ -9,6 +9,8 @@ A convolutional neural network (CNN) for binary classification of pediatric ches
 
 The model achieves **96.63% accuracy** and **0.9914 ROC-AUC** on 624 held-out test images.
 
+📄 **Full report:** [report/Pneumonia_CNN_Report.pdf](report/Pneumonia_CNN_Report.pdf)
+
 ![Grad-CAM Visualizations](figs/predictions.png)
 
 *Predictions on unseen test X-rays (green = correct, red = error) with Grad-CAM heat maps showing the regions that drove each decision.*
