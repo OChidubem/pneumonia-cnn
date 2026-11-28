@@ -1,0 +1,44 @@
+[
+  {
+    "index": 578,
+    "true": "Normal",
+    "pred": "Normal",
+    "p_pneumonia": 0.0014512008056044579,
+    "correct": true
+  },
+  {
+    "index": 385,
+    "true": "Normal",
+    "pred": "Normal",
+    "p_pneumonia": 0.006408346351236105,
+    "correct": true
+  },
+  {
+    "index": 561,
+    "true": "Pneumonia",
+    "pred": "Pneumonia",
+    "p_pneumonia": 0.9267857074737549,
+    "correct": true
+  },
+  {
+    "index": 360,
+    "true": "Pneumonia",
+    "pred": "Pneumonia",
+    "p_pneumonia": 0.9219380021095276,
+    "correct": true
+  },
+  {
+    "index": 510,
+    "true": "Normal",
+    "pred": "Pneumonia",
+    "p_pneumonia": 0.8006482720375061,
+    "correct": false
+  },
+  {
+    "index": 148,
+    "true": "Pneumonia",
+    "pred": "Normal",
+    "p_pneumonia": 0.1239209994673729,
+    "correct": false
+  }
+]

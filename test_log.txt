@@ -1,0 +1,32 @@
+=== TEST SET (624 unseen images) — threshold 0.50 ===
+              precision    recall  f1-score   support
+
+      Normal     0.9571    0.9530    0.9550       234
+   Pneumonia     0.9719    0.9744    0.9731       390
+
+    accuracy                         0.9663       624
+   macro avg     0.9645    0.9637    0.9641       624
+weighted avg     0.9663    0.9663    0.9663       624
+
+{'threshold': 0.5, 'accuracy': 0.9663, 'precision': 0.9719, 'recall_sensitivity': 0.9744, 'specificity': np.float64(0.953), 'f1': 0.9731, 'auc': 0.9914, 'tn': 223, 'fp': 11, 'fn': 10, 'tp': 380}
+
+=== TEST SET — validation-tuned threshold 0.231 ===
+              precision    recall  f1-score   support
+
+      Normal     0.9817    0.9145    0.9469       234
+   Pneumonia     0.9507    0.9897    0.9698       390
+
+    accuracy                         0.9615       624
+   macro avg     0.9662    0.9521    0.9584       624
+weighted avg     0.9623    0.9615    0.9612       624
+
+{'threshold': 0.2315, 'accuracy': 0.9615, 'precision': 0.9507, 'recall_sensitivity': 0.9897, 'specificity': np.float64(0.9145), 'f1': 0.9698, 'auc': 0.9914, 'tn': 214, 'fp': 20, 'fn': 4, 'tp': 386}
+
+=== Individual predictions on unseen test images ===
+{'index': 578, 'true': 'Normal', 'pred': 'Normal', 'p_pneumonia': 0.0014512008056044579, 'correct': True}
+{'index': 385, 'true': 'Normal', 'pred': 'Normal', 'p_pneumonia': 0.006408346351236105, 'correct': True}
+{'index': 561, 'true': 'Pneumonia', 'pred': 'Pneumonia', 'p_pneumonia': 0.9267857074737549, 'correct': True}
+{'index': 360, 'true': 'Pneumonia', 'pred': 'Pneumonia', 'p_pneumonia': 0.9219380021095276, 'correct': True}
+{'index': 510, 'true': 'Normal', 'pred': 'Pneumonia', 'p_pneumonia': 0.8006482720375061, 'correct': False}
+{'index': 148, 'true': 'Pneumonia', 'pred': 'Normal', 'p_pneumonia': 0.1239209994673729, 'correct': False}
+Figures written to figs/
